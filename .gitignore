@@ -1,0 +1,17 @@
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Entorno virtual
+.venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos de macOS
+.DS_Store
+
+# Ejercicios adicionales de clase
+comparador_modelos.py
