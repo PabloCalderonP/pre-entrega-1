@@ -32,7 +32,7 @@ La consulta utilizada como ejemplo es:
 
 ## Tecnologías utilizadas
 
-- Python 3.11 o superior.
+- Python 3.12 o superior.
 - Asyncio.
 - OpenAI SDK.
 - Anthropic SDK.
@@ -229,7 +229,7 @@ El proyecto utiliza Pydantic para validar los siguientes modelos.
 
 - Temperature entre 0 y 2, ambos incluidos.
 - Max_tokens superior a 0.
-- Temperatura predeterminada de 0.7.
+- Temperatura opcional, con valor predeterminado None.
 - Máximo de tokens predeterminado de 300.
 
 ### ModelResponse
